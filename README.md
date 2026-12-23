@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Seha Kim
 
-<!--
-**epochsummer/epochsummer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software engineer with a B.S. in Computer Science
+and a minor in Mathematics from New York University.
 
-Here are some ideas to get you started:
+I'm interested in machine learning, information retrieval,
+and backend systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Building
+
+- FilingsIQ — A retrieval-augmented question-answering
+  system for SEC financial filings.
+
+## Technical Skills
+
+- Languages: Python, C++, TypeScript, SQL
+- Machine Learning: scikit-learn, NumPy, pandas
+- Backend: FastAPI, Django, PostgreSQL, Redis
+- Infrastructure: Docker, Git, Linux, AWS
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/seha-kim-/)
